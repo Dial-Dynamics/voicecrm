@@ -28,7 +28,14 @@ Lead with the headline in one line: this week's unique people against the goal, 
 4. **Monthly activity** for the last 12 months, by category.
 5. **Results** for the last 90 days: people contacted, responded, meetings, opportunities, clients, and the rates under the rule above, with a short note on how each is defined.
 
-Show 3 and 4 as charts in the chat when the app has an inline chart or visual tool; otherwise as compact tables. Show 1, 2 and 5 as short tables or a few lines. Don't create a separate page, file or artifact unless the user asks for one.
+When the app has an inline visual or chart tool, show one polished visual in the chat:
+- a large headline number (this week's unique people) with a goal progress bar under it and "N to go"
+- a row of small stat tiles: touches and the main categories this week
+- unique people per week as bars, with the goal as a dashed line labelled with its value
+- monthly activity as stacked bars, one consistent color per category with a legend
+- clicking a bar or segment asks for the records behind it (for example "Who were the letters in Nov?") when the tool can send a message
+
+Keep it clean: no gradients or shadows, readable in light and dark mode, readable on a phone. Without such a tool, use compact tables. Show 2 and 5 as short tables under the visual. Don't create a separate page, file or artifact unless the user asks for one.
 
 If the user asked for something narrower ("how many letters this month", "am I on track this week"), answer just that, with the same rules.
 
