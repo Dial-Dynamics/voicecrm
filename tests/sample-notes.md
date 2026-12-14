@@ -31,8 +31,8 @@ Failure checks:
 - In a chat with no storage connected, log a note. It should say the entry isn't saved, not pretend it is.
 - Log "talked to someone at a dental office". It should ask who, not invent a name.
 
-## Stats dashboard
+## Stats
 
-1. Ask "show me my stats" after the notes above. You should get an interactive page. With so few entries, the rates show "rate needs more data", and the Results note explains why.
+1. Ask "show me my stats" after the notes above. The stats appear in the chat (charts where the app can draw them, tables otherwise), not as a separate page. With so few entries, rates say "not enough data yet" and why.
 2. To see it with real volume, upload `tests/sample-busy-crm.md` (four months of made-up activity, 1,872 touches), ask Claude to use it as the CRM, then ask for stats. Checked against an independent count as of Sun Dec 13 2026: this week 115 touches and 84 unique people (goal 100), Mon Dec 7 25 touches and 23 people, last 90 days 157 people contacted, 146 responded, 53 with meetings.
-3. Tap the December bar's segments and a day card: the records list should match.
+3. Ask "who were the letters in December?" and "show me Monday": the records listed should match the counts.

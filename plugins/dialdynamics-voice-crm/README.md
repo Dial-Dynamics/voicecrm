@@ -12,7 +12,7 @@ VoiceCRM turns voice notes and quick messages into a clean, searchable CRM that 
 - **Search your history.** "What did I discuss with Acme?" "Who's interested?" "What did Sarah say about pricing?"
 - **Track follow-ups.** "Who do I need to call this week?" lists what's due and what's overdue.
 - **Update records.** "Move Acme to meeting booked." "John's follow-up is Friday, not Wednesday."
-- **Prospecting stats dashboard.** "Show me my stats." An interactive page with monthly trends by type (calls, voicemails, emails, letters, visits, meetings), daily and weekly cards showing total touches and unique people, progress toward a weekly goal you set, and results (responses, meetings, opportunities, clients). Tap any bar to see the people and companies behind it. All numbers are computed by the page from your file, not estimated.
+- **Prospecting stats in the chat.** "Show me my stats." Monthly trends by type (calls, voicemails, emails, letters, visits, meetings), daily and weekly totals with unique people, progress toward a weekly goal you set, and results (responses, meetings, opportunities, clients). Ask "who were the letters in November?" to see the people and companies behind any number. Counted with fixed rules so the numbers mean the same thing every week.
 - **Weekly debrief.** "Give me my CRM debrief." See how many calls connected, where conversations stall (gatekeeper, opener, pitch, ask) and which objections come up most, with one concrete thing to work on next week.
 
 ## Where your data lives
@@ -23,7 +23,7 @@ You need at least one place Claude can write files: a folder added in the Claude
 
 ## What it runs and sends
 
-VoiceCRM is one skill, a format reference, a starter template and a self-contained HTML stats page. The stats page runs only in your browser on the CRM text Claude places in it; it loads nothing from the internet and sends nothing anywhere. There is no MCP server and no network call. It reads and writes `crm.md` only through the storage connectors or folders you have already given Claude access to, and it sends your data nowhere else. The plugin's authors never see your CRM.
+VoiceCRM is instructions only: one skill, reference notes and a starter template. It contains no code, no MCP server and no network calls. It reads and writes `crm.md` only through the storage connectors or folders you have already given Claude access to, and it sends your data nowhere else. The plugin's authors never see your CRM.
 
 ## Example prompts
 
