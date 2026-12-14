@@ -40,3 +40,5 @@ The file has a Contacts table (one row per person) and an append-only Log (one e
 ## About
 
 VoiceCRM is made by [DialDynamics](https://getdialdynamics.com). Licensed under MIT.
+
+[Privacy](https://www.getdialdynamics.com/privacy)
