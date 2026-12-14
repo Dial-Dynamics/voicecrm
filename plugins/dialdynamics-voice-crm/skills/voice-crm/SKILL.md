@@ -105,10 +105,10 @@ The file is the user's only record. Losing an entry is the worst failure this pl
 
 "Show me my stats", "how much prospecting did I do this month", "am I hitting my weekly goal", "prospecting analytics".
 
-The dashboard is `assets/stats-dashboard.html`. It parses `crm.md` itself and computes every number in code, so the figures are exact and the same every time. Do not count or estimate the numbers yourself.
+The dashboard page is the HTML in the fenced code block of `assets/stats-dashboard.md`. It parses `crm.md` itself and computes every number in code, so the figures are exact and the same every time. Do not count or estimate the numbers yourself.
 
 1. Read the full current `crm.md` (section 6, rules 1 and 2).
-2. Take the dashboard file and replace the single `{{CRM_MARKDOWN}}` placeholder with the full file text, unchanged except that every `</` is written as `<\/`. Change nothing else in the page.
+2. Copy that HTML, exactly as it is between the ```html line and the closing ``` line, and replace the single `{{CRM_MARKDOWN}}` placeholder with the full file text, unchanged except that every `</` is written as `<\/`. Change nothing else in the page.
 3. Show the result as an interactive page, using whatever this app offers for that (an artifact, an HTML preview, or an `.html` file the user can open). Name it `Prospecting stats YYYY-MM-DD`.
 4. In your reply, give the headline in one or two lines, taken from what the page shows: this week's unique people against the goal, and the busiest category this month. If you can't read the rendered numbers, say the page has them rather than guessing.
 5. If `## Settings` has no `Weekly goal`, mention once that the user can set one ("- Weekly goal: 100 unique people").

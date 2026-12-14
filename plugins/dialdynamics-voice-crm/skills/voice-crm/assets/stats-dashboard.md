@@ -1,3 +1,8 @@
+# Stats dashboard page
+
+The complete page is the HTML in the fenced block below. To show stats, copy everything between the opening ```html line and the closing ``` line, fill in the CRM placeholder as SKILL.md section 8 says, and show the result as an interactive page. Change nothing else.
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,10 +16,8 @@
     --c-calls: #0f5b8a; --c-vm: #5aa0cf; --c-email: #7a5ab8; --c-letters: #d07a2c;
     --c-visits: #c9a227; --c-meetings: #1d7a4f; --c-other: #9aa5b1;
   }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #10161d; --card: #18212b; --ink: #e8edf2; --muted: #9aa7b4; --line: #2a3542;
+  :root.dark { --bg: #10161d; --card: #18212b; --ink: #e8edf2; --muted: #9aa7b4; --line: #2a3542;
       --accent: #5aa9dd; --accent-soft: #1d3446; --good: #4cc18a; --warn: #e0a050; }
-  }
   * { box-sizing: border-box; }
   body { margin: 0; font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     background: var(--bg); color: var(--ink); }
@@ -110,6 +113,7 @@
 <script>
 (function () {
   "use strict";
+  if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.classList.add("dark");
 
   // ---------- Definitions (kept in one place so the numbers are auditable) ----------
   var CATEGORIES = [
@@ -379,3 +383,4 @@
 </script>
 </body>
 </html>
+```
