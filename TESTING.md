@@ -32,13 +32,7 @@ Test on the phone with Drive at least once. That's the real use case: voice mode
 
 Work through `tests/sample-notes.md` in order. It lists six voice notes, four questions and three failure checks, with what a correct result looks like for each.
 
-To check the file it wrote:
-
-```
-python3 tests/check_crm.py path/to/crm.md --since 2026-12-07
-```
-
-It reports format problems (wrong column count, made-up status values, duplicate contacts, IDs out of order) and prints the debrief numbers, so you can compare them with what Claude told you. `tests/expected-crm.md` is what a correct run of the sample notes produces.
+Compare the file it wrote with `tests/expected-crm.md`, which is what a correct run of the sample notes produces.
 
 ## 4. Use it for real for a week or two
 
