@@ -1,0 +1,22 @@
+{
+  "name": "dialdynamics-voice-crm",
+  "displayName": "VoiceCRM",
+  "version": "1.0.0",
+  "description": "Talk through your calls and Claude keeps your CRM: a plain crm.md file in your own Google Drive, Notion or local folder. Log calls by voice, search past conversations, track follow-ups and get a weekly debrief of where your calls stall and which objections you hear most.",
+  "author": {
+    "name": "DialDynamics",
+    "url": "https://getdialdynamics.com"
+  },
+  "homepage": "https://getdialdynamics.com",
+  "license": "MIT",
+  "keywords": [
+    "crm",
+    "sales",
+    "prospecting",
+    "cold-calling",
+    "voice-notes",
+    "follow-ups",
+    "markdown"
+  ],
+  "repository": "https://github.com/Dial-Dynamics/voicecrm"
+}

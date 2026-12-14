@@ -1,0 +1,17 @@
+{
+  "name": "dialdynamics",
+  "owner": {
+    "name": "DialDynamics",
+    "url": "https://getdialdynamics.com"
+  },
+  "metadata": {
+    "description": "Plugins from DialDynamics for people who prospect by phone."
+  },
+  "plugins": [
+    {
+      "name": "dialdynamics-voice-crm",
+      "source": "./plugins/dialdynamics-voice-crm",
+      "description": "Log calls by voice into a crm.md file you own, track follow-ups and get a weekly call debrief."
+    }
+  ]
+}
