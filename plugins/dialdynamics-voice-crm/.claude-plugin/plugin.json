@@ -1,7 +1,7 @@
 {
   "name": "dialdynamics-voice-crm",
   "displayName": "VoiceCRM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Talk through your calls and Claude keeps your CRM: a plain crm.md file in your own Google Drive, Notion or local folder. Log calls by voice, search past conversations, track follow-ups and get a weekly debrief of where your calls stall and which objections you hear most.",
   "author": {
     "name": "DialDynamics",

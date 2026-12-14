@@ -1,6 +1,6 @@
 # Stats
 
-Show stats right in the chat, worked out fresh each time from the current `crm.md`. The counting rules below are fixed: follow them exactly so the numbers mean the same thing every week.
+Show stats right in the chat, worked out fresh each time from the current CRM file. The counting rules below are fixed: follow them exactly so the numbers mean the same thing every week.
 
 ## Counting rules
 
@@ -16,7 +16,7 @@ Parse every log entry (heading `### L-#### · YYYY-MM-DD · Contact · Company`,
 - **Opportunities**: contacts whose current Status is `Opportunity` or `Proposal`. **Clients**: Status `Won`. These are current counts, not limited to the period.
 - **Rates** (responded ÷ people contacted, meetings ÷ people contacted): show only when at least 20 people were contacted in the period and no more than 25% of them have only `Unknown` or blank Reached. Otherwise show "not enough data yet" and say why.
 
-**Count with code** whenever you can run it: parse the file and compute every number in a script, then show the results. Never estimate. If you can't run code, count entry by entry and say the figures were counted by hand.
+**Count with code** whenever you can run it: parse the file and compute every number in code, then show the results. Never estimate. If you can't run code, count entry by entry and say the figures were counted by hand.
 
 ## What to show in the chat
 

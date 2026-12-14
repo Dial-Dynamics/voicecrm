@@ -1,4 +1,4 @@
-# crm.md format (v1)
+# CRM file format (v1)
 
 The file may begin with an optional `## Settings` section of `- Key: value` lines holding the user's standing preferences, for example:
 
@@ -108,4 +108,4 @@ Record an objection only if the prospect raised it. If the user says how they ha
 
 ## Starting a new file
 
-Copy `assets/crm-template.md`. Keep the heading names and the table header exactly, so the file stays readable by future versions of this plugin. Users may add their own sections below `## Log`; leave them untouched.
+Copy the `crm-template` file in the `assets` folder. Keep the heading names and the table header exactly, so the file stays readable by future versions of this plugin. Users may add their own sections below `## Log`; leave them untouched.

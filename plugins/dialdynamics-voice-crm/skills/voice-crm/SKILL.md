@@ -1,13 +1,13 @@
 ---
 name: voice-crm
-description: Log sales touches (calls, voicemails, emails, drop-in visits, building walks, letter drop-offs, meetings, events) and follow-up activity from voice notes or quick messages into the user's own crm.md file, then search it, update it, list follow-ups, run a weekly debrief and show prospecting stats in the chat. Use when the user dictates or types something like "log this", "spoke with John at Acme", "left a voicemail for...", "dropped a letter at 500 Centre St", "who do I need to follow up with", "what did Sarah say about pricing", "update Acme to meeting booked", "give me my CRM debrief", or "show me my prospecting stats".
+description: Log sales touches (calls, voicemails, emails, drop-in visits, building walks, letter drop-offs, meetings, events) and follow-up activity from voice notes or quick messages into the user's own CRM file, then search it, update it, list follow-ups, run a weekly debrief and show prospecting stats in the chat. Use when the user dictates or types something like "log this", "spoke with John at Acme", "left a voicemail for...", "dropped a letter at 500 Centre St", "who do I need to follow up with", "what did Sarah say about pricing", "update Acme to meeting booked", "give me my CRM debrief", or "show me my prospecting stats".
 ---
 
 # VoiceCRM
 
-The user talks, you keep their CRM. The CRM is one Markdown file, `crm.md`, stored somewhere the user owns. This plugin has no server and sends nothing anywhere: you read and write the file with whatever storage tools the user already has in this session.
+The user talks, you keep their CRM. The CRM is one Markdown file named `crm` with the `.md` extension ("the CRM file"), stored somewhere the user owns. This plugin has no server and sends nothing anywhere: you read and write the file with whatever storage tools the user already has in this session.
 
-Read `references/crm-format.md` before the first write in a conversation. It defines the file layout, the allowed values for each field and the objection list. Read `references/debrief.md` before running a debrief, and `references/stats.md` before building stats. `assets/crm-template.md` is the empty starter file.
+Read the `crm-format` file in the `references` folder before the first write in a conversation. It defines the file layout, the allowed values for each field and the objection list. Read the `debrief` reference before running a debrief, and the `stats` reference before building stats. The `crm-template` file in the `assets` folder is the empty starter file.
 
 ## 1. Find the CRM file
 
@@ -16,9 +16,9 @@ Do this once per conversation, before the first read or write.
 Cloud apps (Google Drive, Notion, Dropbox, OneDrive, Box) are used only when the user asks for one. Having a connector connected is not permission to search it or create files in it.
 
 1. If the user named a place in this conversation ("save it to Google Drive", "put it in Notion", "use my CRM folder"), or their saved preferences or memory say where their CRM lives, use that place and no other, and don't ask again. If you already used the file earlier in this conversation, use that.
-2. Otherwise look for an existing `crm.md` only in the working folder or a folder the user connected (desktop app, Cowork, Claude Code).
+2. Otherwise look for an existing CRM file only in the working folder or a folder the user connected, for example in the Claude desktop app.
 3. If you find exactly one, use it. If you find several, ask which one in one short question.
-4. If you find none, ask once where to keep it before creating anything. Name the places you can actually write to, the local folder first. Create it only after the user answers, from `assets/crm-template.md`, and say where it is. In Google Drive, upload it as a plain Markdown file (`text/markdown`, with conversion to a Google Doc turned off) named `crm.md` in My Drive, so later edits replace the text exactly.
+4. If you find none, ask once where to keep it before creating anything. Name the places you can actually write to, the local folder first. Create it only after the user answers, from the `crm-template` file, and say where it is. In Google Drive, save it in My Drive as a plain Markdown file, not converted to a Google Doc, so later edits replace the text exactly.
 5. If you have no tool that can write a file, say so in one sentence: the entry below is not saved yet. Name what would fix it (open this in the Claude desktop app with a folder added, or name a connected app to save it in). Still show the formatted entry so nothing is lost. Never say something was saved when it was not.
 
 ## 2. Log a note
@@ -39,7 +39,7 @@ From a visit, capture what the user noticed as well as who they spoke to: who re
 
 ### Steps
 
-1. **Extract** the fields in `references/crm-format.md` from what the user said. Voice transcripts are messy: fix obvious transcription errors in names and companies only when the intended word is clear, and keep the user's own words for objections and for what people said.
+1. **Extract** the fields in the `crm-format` reference from what the user said. Voice transcripts are messy: fix obvious transcription errors in names and companies only when the intended word is clear, and keep the user's own words for objections and for what people said.
 2. **Never invent.** A field the user did not mention stays blank. Do not guess emails, phone numbers, roles, budgets or last names.
 3. **Mark uncertainty.** If the user is unsure of a name, role or impression ("I think her name was Jenny", "seemed like he makes the calls"), keep it and add `(unsure)` after it. Never silently firm it up.
 4. **Resolve dates.** Turn "today", "next Wednesday", "in two weeks", "in four months" into an absolute date (YYYY-MM-DD) from the current date. Interaction date defaults to today.
@@ -99,13 +99,13 @@ The file is the user's only record. Losing an entry is the worst failure this pl
 
 ## 7. Weekly debrief
 
-"Give me my CRM debrief", "how did my calls go this week", "what objections am I hearing". Follow `references/debrief.md`.
+"Give me my CRM debrief", "how did my calls go this week", "what objections am I hearing". Follow the `debrief` reference.
 
 ## 8. Stats
 
 "Show me my stats", "how much prospecting did I do this month", "am I hitting my weekly goal", "prospecting analytics".
 
-Read the full current `crm.md` (section 6, rules 1 and 2), then show stats in the chat following `references/stats.md`. Its counting rules are fixed: follow them exactly, and count with code whenever you can.
+Read the full current CRM file (section 6, rules 1 and 2), then show stats in the chat following the `stats` reference. Its counting rules are fixed: follow them exactly, and count with code whenever you can.
 
 ## Style
 
@@ -115,4 +115,4 @@ Read the full current `crm.md` (section 6, rules 1 and 2), then show stats in th
 
 ## Settings
 
-`crm.md` may start with a `## Settings` section of simple `- Key: value` lines, such as `- Default follow-up: 4 months`. Follow them. When the user states a standing preference for how their CRM works ("my default follow-up is four months", "always log the address on visits"), offer to add it to Settings so it applies in every chat, then add it if they agree.
+The CRM file may start with a `## Settings` section of simple `- Key: value` lines, such as `- Default follow-up: 4 months`. Follow them. When the user states a standing preference for how their CRM works ("my default follow-up is four months", "always log the address on visits"), offer to add it to Settings so it applies in every chat, then add it if they agree.
